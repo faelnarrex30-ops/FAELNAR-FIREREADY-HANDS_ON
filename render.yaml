@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: fireready-v2-hands-on
+    name: fireready-class-demo
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
